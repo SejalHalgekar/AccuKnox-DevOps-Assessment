@@ -1,0 +1,23 @@
+
+# TLS private keys and generated certificates
+certs/*.key
+certs/*.crt
+
+# Local environment files
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Docker
+*.log
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
