@@ -358,4 +358,4 @@ The implementation provides hands-on experience with container management, CI/CD
 
 **Developed by Sejal Halgekar**
 
-*AccuKnox DevOps Trainee Practical Assessment*
+
